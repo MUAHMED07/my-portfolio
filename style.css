@@ -114,9 +114,9 @@ text-decoration: none;
 .home-img .img-box .img-items {
     width: 100%;
     height: 100%;
-    background: slateblue;
+    background: gray;
     border-radius: 50%;
-       border: 5px solid #7cf03d;
+    border: 5px solid #7cf03d;
     display: flex;
     justify-content: center;
     overflow: hidden;
